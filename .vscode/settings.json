@@ -1,0 +1,17 @@
+{
+    "sqltools.connections": [
+        {
+            "pgOptions": {
+                "ssl": {
+                    "rejectUnauthorized": true
+                }
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "driver": "PostgreSQL",
+            "connectString": "postgresql://atlas_user:AbzsiKEfKFeLrBWgLhHETYqSIGzONZlC@dpg-dcfal6bl550s738gv9lg-a.oregon-postgres.render.com/atlas_ai_oyzm",
+            "name": "alts-postgrs"
+        }
+    ]
+}
